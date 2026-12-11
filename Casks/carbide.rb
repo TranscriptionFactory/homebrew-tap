@@ -1,13 +1,13 @@
 cask "carbide" do
-  version "2.50.2"
+  version "2.51.0"
 
   on_arm do
-    sha256 "628f83dc035f65f7cc080be0e65fafee66aa3964cbda99ddcf7dab94186c386c"
+    sha256 "39a25b3fd4c9b7ef5608ecf106e46584a670d9e67b10d0274bba7223cc9d5def"
     url "https://github.com/TranscriptionFactory/carbide/releases/download/v#{version}/carbide_#{version}_aarch64.dmg"
   end
 
   on_intel do
-    sha256 "076adc9b1bfd88da2749dcd818b9bb52fc8c122d6fc953db2790bc513d9383aa"
+    sha256 "d0607d37b5b3dc864592f4ceac81ef6549deca8711d1b0223cb86f5aa40c812a"
     url "https://github.com/TranscriptionFactory/carbide/releases/download/v#{version}/carbide_#{version}_x64.dmg"
   end
 
